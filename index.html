@@ -3,44 +3,97 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wanted Support</title>
+  <meta name="description" content="Wanted is a simple wishlist app for saving products, tracking price changes, and keeping future buys organized.">
+  <meta property="og:title" content="Wanted: Wishlist">
+  <meta property="og:description" content="Save products, track price changes, and keep every future buy in one place.">
+  <meta property="og:image" content="https://liquorice-head.github.io/wanted-app/assets/wanted-icon.png">
+  <meta name="theme-color" content="#f6eee8">
+  <title>Wanted: Wishlist</title>
+  <link rel="icon" href="./assets/wanted-icon.png">
+  <link rel="apple-touch-icon" href="./assets/wanted-icon.png">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <main class="page">
-    <section class="card">
-      <p class="eyebrow">Wanted</p>
-      <h1>Support</h1>
-      <p class="lead">
-        Wanted is a wishlist app for saving products, tracking price changes, and organizing items with tags on iPhone and iPad.
-      </p>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="Wanted home">
+      <img src="./assets/wanted-icon.png" alt="" class="brand-icon">
+      <span>Wanted</span>
+    </a>
+    <nav class="nav-links" aria-label="Site navigation">
+      <a href="#features">Features</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="mailto:savsys2.0@gmail.com">Support</a>
+    </nav>
+  </header>
 
-      <h2>Contact</h2>
-      <p>
-        If you need help, have a bug report, or want to suggest an improvement, contact:
-      </p>
-      <p>
-        <a href="mailto:savsys2.0@gmail.com">savsys2.0@gmail.com</a>
-      </p>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Wanted: Wishlist</p>
+        <h1>Your wishlist, price-aware.</h1>
+        <p class="lead">
+          Save products, track price changes, and keep every future buy in one clean place.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="https://apps.apple.com/ru/app/wanted-wishlist/id6757388259?l=en-GB" rel="noopener">
+            Download on the App Store
+          </a>
+          <span class="price-note">One-time purchase. No ads or subscriptions.</span>
+        </div>
+      </div>
 
-      <h2>What to include</h2>
-      <ul>
-        <li>Your device model and iOS/iPadOS version</li>
-        <li>A short description of the issue</li>
-        <li>Steps to reproduce it, if possible</li>
-      </ul>
+      <div class="hero-media" aria-label="Wanted app screenshot">
+        <img src="./assets/wanted-main.png" alt="Wanted wishlist screen on iPhone">
+      </div>
+    </section>
 
-      <h2>Notes</h2>
-      <p>
-        Price parsing depends on how each website structures its product pages. On some stores, parsing may be inaccurate or may not work at all.
-      </p>
+    <section class="feature-strip" aria-label="App highlights">
+      <div>
+        <strong>Save from links</strong>
+        <span>Paste a URL or use the iOS share sheet.</span>
+      </div>
+      <div>
+        <strong>Watch prices</strong>
+        <span>Refresh items and review price history.</span>
+      </div>
+      <div>
+        <strong>Stay organized</strong>
+        <span>Use tags, filters, and iCloud sync.</span>
+      </div>
+    </section>
 
-      <p class="footer-links">
-        <a href="./privacy.html">Privacy Policy</a>
-        <span>•</span>
-        <a href="https://github.com/liquorice-head/wanted-support">Support Repository</a>
-      </p>
+    <section class="showcase" id="features">
+      <div class="section-copy">
+        <p class="eyebrow">Price tracking</p>
+        <h2>See every price move before you buy.</h2>
+        <p>
+          Wanted can parse product details when supported, keep price history, and help you check whether now is the right time to buy.
+        </p>
+      </div>
+      <div class="phone-row">
+        <img src="./assets/wanted-price.png" alt="Wanted price tracking screen on iPhone">
+        <img src="./assets/wanted-tags.png" alt="Wanted tags screen on iPhone">
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="section-copy">
+        <p class="eyebrow">Small by design</p>
+        <h2>A practical wishlist without account clutter.</h2>
+        <p>
+          Wanted was built as a hobby project for a simple job: remember what you want, keep it sorted, and check prices without ads, subscriptions, or data collection.
+        </p>
+      </div>
+      <a class="secondary-button" href="https://apps.apple.com/ru/app/wanted-wishlist/id6757388259?l=en-GB" rel="noopener">
+        Get Wanted
+      </a>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Aleksandr Smirnov</span>
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="mailto:savsys2.0@gmail.com">Support</a>
+  </footer>
 </body>
 </html>

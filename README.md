@@ -1,13 +1,13 @@
-# Wanted Support
+# Wanted Public Site
 
-Public support and privacy information for **Wanted**.
+Public landing, support, and privacy information for **Wanted**.
 
 Wanted is a wishlist app for saving products, tracking price changes, and organizing items with tags on iPhone and iPad.
 
 ## Links
 
-- Support: `https://liquorice-head.github.io/wanted-support/`
-- Privacy Policy: `https://liquorice-head.github.io/wanted-support/privacy.html`
+- Landing and support: `https://liquorice-head.github.io/wanted-app/`
+- Privacy Policy: `https://liquorice-head.github.io/wanted-app/privacy.html`
 
 ## Contact
 
