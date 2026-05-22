@@ -234,6 +234,7 @@ li {
   line-height: 1.45;
 }
 
+.privacy-band,
 .showcase,
 .closing {
   display: grid;
@@ -243,12 +244,39 @@ li {
   padding: 108px 0;
 }
 
+.privacy-band {
+  grid-template-columns: minmax(0, 680px) minmax(260px, 360px);
+  justify-content: space-between;
+  padding: 92px 0 64px;
+}
+
 .section-copy {
   max-width: 470px;
 }
 
 .section-copy p:not(.eyebrow) {
   color: var(--muted);
+}
+
+.privacy-band .section-copy {
+  max-width: 640px;
+}
+
+.privacy-points {
+  display: grid;
+  gap: 10px;
+}
+
+.privacy-points span {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 0 16px;
+  background: rgba(255, 255, 255, 0.64);
+  color: var(--text);
+  font-weight: 800;
 }
 
 .phone-row {
@@ -348,6 +376,7 @@ ul {
   }
 
   .hero,
+  .privacy-band,
   .showcase,
   .closing {
     grid-template-columns: 1fr;
@@ -372,6 +401,7 @@ ul {
     min-height: 0;
   }
 
+  .privacy-band,
   .showcase,
   .closing {
     gap: 32px;
